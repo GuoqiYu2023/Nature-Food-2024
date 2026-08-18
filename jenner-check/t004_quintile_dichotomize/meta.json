@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_quintile_dichotomize",
+  "source_file": "Table S7.sas",
+  "source_blob_sha": "69b5d8b53f8caae8198674ad63658878ec4e4913",
+  "source_commit": "6c124153f8bac04ab7fe9dc0e376dc68b71f02f4",
+  "notes": "Keeps the %quint macro exactly as written -- PROC UNIVARIATE percentile extraction, CALL SYMPUT into macro variables, then a conditional DATA step recode at the 80th percentile -- applied to 2 representative chemicals instead of ~90. This is the percentile-driven macro-variable thresholding technique unique to this script among the bundles shipped. Proprietary Windows LIBNAME replaced with a 24-row synthetic DATA step shaped like chemical_diet_final_analysis (no cohort data used)."
+}

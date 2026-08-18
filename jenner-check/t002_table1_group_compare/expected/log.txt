@@ -1,0 +1,28 @@
+NOTE: Option OBS changed to 100.
+NOTE: Option OBS changed to 100.
+NOTE: DATA chemical_diet_final_analysis
+
+NOTE: Processing inline DATALINES (24 lines)
+
+NOTE: Read 24 rows from DATALINES.
+NOTE: Wrote chemical_diet_final_analysis (24 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA chemical_diet_final_analysis
+
+
+NOTE: Read 24 rows from chemical_diet_final_analysis.
+NOTE: Wrote chemical_diet_final_analysis (24 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=chemical_diet_final_analysis
+
+NOTE: Read 24 rows from chemical_diet_final_analysis.
+NOTE: Wrote chemical_diet_final_analysis (24 rows, 9 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC NPAR1WAY data=chemical_diet_final_analysis
+

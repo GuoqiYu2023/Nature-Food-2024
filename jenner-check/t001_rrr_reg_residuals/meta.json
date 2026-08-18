@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_rrr_reg_residuals",
+  "source_file": "RRR.sas",
+  "source_blob_sha": "0f408ab50e9daef8b8cb760a2769e1b2e3adc773",
+  "source_commit": "6c124153f8bac04ab7fe9dc0e376dc68b71f02f4",
+  "notes": "Keeps the %RunReg PROC REG residual-generation macro and the rename/keep/sort/merge pattern that follows it verbatim; reduced the chemical loop from ~90 calls to 4 representative analytes (one OCP, one PBDE, one PCB, one metal) and replaced the proprietary Windows LIBNAME with a 24-row synthetic DATA step shaped like chemical_diet_final_analysis (no cohort data used). Dropped the trailing PROC PLS/RRR + PROC EXPORT stage (needs ~90 residual columns and a hardcoded output path) to keep the bundle focused on the reusable residual-generation technique."
+}

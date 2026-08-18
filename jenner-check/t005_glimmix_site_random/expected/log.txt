@@ -1,0 +1,37 @@
+NOTE: Option OBS changed to 100.
+NOTE: Option OBS changed to 100.
+NOTE: DATA chemical_diet_final_analysis
+
+NOTE: Processing inline DATALINES (24 lines)
+
+NOTE: Read 24 rows from DATALINES.
+NOTE: Wrote chemical_diet_final_analysis (24 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC GLIMMIX data=chemical_diet_final_analysis
+
+NOTE: ODS OUTPUT: ParameterEstimates -> adjust_TEIlog_HCB
+NOTE: Using Python wrapper for PROC GLIMMIX
+NOTE: PROC GLIMMIX results written to: ./ods_output/glimmix_normal.spec.json
+NOTE: ODS plot written: glimmix_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: glimmix_residual_histogram_panel.spec.json
+NOTE: ODS plot written: glimmix_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: glimmix_qq_plot.spec.json
+NOTE: ODS OUTPUT: ParameterEstimates written to 'adjust_TEIlog_HCB'.
+NOTE: PROC GLIMMIX data=chemical_diet_final_analysis
+
+NOTE: ODS OUTPUT: ParameterEstimates -> adjust_TEIlog_PCB153
+NOTE: Using Python wrapper for PROC GLIMMIX
+NOTE: PROC GLIMMIX results written to: ./ods_output/glimmix_normal.spec.json
+NOTE: ODS plot written: glimmix_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: glimmix_residual_histogram_panel.spec.json
+NOTE: ODS plot written: glimmix_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: glimmix_qq_plot.spec.json
+NOTE: ODS OUTPUT: ParameterEstimates written to 'adjust_TEIlog_PCB153'.
+NOTE: PROC PRINT data=adjust_TEIlog_HCB
+
+NOTE: PROC PRINT completed: 17 observations printed, 5 variables
+NOTE: PROC PRINT data=adjust_TEIlog_PCB153
+
+NOTE: PROC PRINT completed: 17 observations printed, 5 variables

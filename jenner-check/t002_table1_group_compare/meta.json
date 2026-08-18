@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_table1_group_compare",
+  "source_file": "Create restults for Table 1 and Table S3.sas",
+  "source_blob_sha": "cc6a03e96075406063163317ae072927fe027307",
+  "source_commit": "6c124153f8bac04ab7fe9dc0e376dc68b71f02f4",
+  "notes": "Keeps the authors' lipid-adjustment formula (X_adjusted = X_sqrt2 / TotalLipid * 100000) and the PROC MEANS / PROC NPAR1WAY WILCOXON group-comparison exactly as written; reduced from ~90 chemicals to 3 representative analytes and from 3 dietary-score median-split groups (aMed/AHEI/DASH) to 1 (amed_median), which is the same technique repeated. Proprietary Windows LIBNAME replaced with a 24-row synthetic DATA step shaped like chemical_diet_final_analysis (no cohort data used)."
+}
