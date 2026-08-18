@@ -1,0 +1,144 @@
+     The GLIMMIX Procedure      
+       Model Information        
+
+Item                       Value
+----------------------  --------
+Distribution              normal
+Link Function           identity
+Estimation Technique        rspl
+Number of Observations        24
+
+       Number of Observations        
+
+Description                     Value
+---------------------------  --------
+Number of Observations Read        24
+Number of Observations Used        24
+
+  Covariance Parameter Estimates  
+
+Cov Parm   Subject        Estimate
+---------  -------------  --------
+Group Var  SITE_ID_fm002    0.1702
+Residual                    0.2104
+
+                  Solutions for Fixed Effects                   
+
+Effect                   Estimate  Std Error   t Value  Pr > |t|
+-----------------------  --------  ---------  --------  --------
+Intercept                  0.4046     1.4361      0.28    0.7863
+C(momrace)[T.0]           -0.5415     0.3555     -1.52    0.1715
+C(momrace)[T.1]           -0.8402     0.4071     -2.06    0.0779
+C(momrace)[T.2]           -0.1690     0.4084     -0.41    0.6915
+C(mombmi_group)[T.0]       0.4219     0.3905      1.08    0.3158
+C(mombmi_group)[T.1]       0.2531     0.4364      0.58    0.5801
+C(momedu)[T.0]            -0.1064     0.5734     -0.19    0.8580
+C(momedu)[T.1]            -0.7728     0.3605     -2.14    0.0693
+C(income_groupnew)[T.0]    0.2289     0.5154      0.44    0.6704
+C(income_groupnew)[T.1]   -0.4725     0.4575     -1.03    0.3361
+C(income_groupnew)[T.2]   -0.5652     0.8898     -0.64    0.5455
+C(cotinine_group)[T.0]    -0.4480     0.3606     -1.24    0.2540
+aMed_noalc                -0.0156     0.0892     -0.17    0.8662
+energy                    -0.0007     0.0004     -1.68    0.1370
+momage                     0.0691     0.0393      1.76    0.1222
+PA_Tot_v0                  0.0873     0.1289      0.68    0.5201
+parity                    -0.3536     0.1550     -2.28    0.0565
+
+      Fit Statistics       
+
+Statistic             Value
+-----------------  --------
+-2 Log Likelihood   57.2189
+
+     The GLIMMIX Procedure      
+       Model Information        
+
+Item                       Value
+----------------------  --------
+Distribution              normal
+Link Function           identity
+Estimation Technique        rspl
+Number of Observations        24
+
+       Number of Observations        
+
+Description                     Value
+---------------------------  --------
+Number of Observations Read        24
+Number of Observations Used        24
+
+  Covariance Parameter Estimates  
+
+Cov Parm   Subject        Estimate
+---------  -------------  --------
+Group Var  SITE_ID_fm002    0.0494
+Residual                    0.5092
+
+                  Solutions for Fixed Effects                   
+
+Effect                   Estimate  Std Error   t Value  Pr > |t|
+-----------------------  --------  ---------  --------  --------
+Intercept                  1.6206     2.2711      0.71    0.4986
+C(momrace)[T.0]           -0.8597     0.5555     -1.55    0.1656
+C(momrace)[T.1]           -0.2303     0.5710     -0.40    0.6988
+C(momrace)[T.2]            0.0157     0.6033      0.03    0.9800
+C(mombmi_group)[T.0]       0.1079     0.5316      0.20    0.8450
+C(mombmi_group)[T.1]       0.1810     0.6986      0.26    0.8030
+C(momedu)[T.0]            -0.5535     0.8180     -0.68    0.5203
+C(momedu)[T.1]            -0.5157     0.5490     -0.94    0.3788
+C(income_groupnew)[T.0]    0.1946     0.7794      0.25    0.8101
+C(income_groupnew)[T.1]   -0.1185     0.7062     -0.17    0.8715
+C(income_groupnew)[T.2]   -0.7126     1.2638     -0.56    0.5905
+C(cotinine_group)[T.0]     0.0052     0.5431      0.01    0.9926
+aMed_noalc                -0.0468     0.1649     -0.28    0.7849
+energy                     0.0000     0.0007      0.00    0.9965
+momage                    -0.0064     0.0642     -0.10    0.9234
+PA_Tot_v0                  0.0914     0.1996      0.46    0.6607
+parity                    -0.3364     0.2413     -1.39    0.2058
+
+      Fit Statistics       
+
+Statistic             Value
+-----------------  --------
+-2 Log Likelihood   61.3638
+
+                 Effect   Estimate    StdErr     tValue     Probt
+-----------------------  ---------  --------  ---------  --------
+Intercept                  0.40459  1.436105   0.281728  0.786299
+C(momrace)[T.0]          -0.541541  0.355455  -1.523515   0.17145
+C(momrace)[T.1]          -0.840247  0.407101  -2.063979  0.077906
+C(momrace)[T.2]           -0.16895   0.40837  -0.413719  0.691461
+C(mombmi_group)[T.0]      0.421892  0.390524   1.080323  0.315808
+C(mombmi_group)[T.1]      0.253075  0.436377   0.579946   0.58013
+C(momedu)[T.0]           -0.106421  0.573353  -0.185611  0.858013
+C(momedu)[T.1]           -0.772792  0.360515  -2.143579  0.069267
+C(income_groupnew)[T.0]   0.228879  0.515381   0.444096  0.670377
+C(income_groupnew)[T.1]  -0.472535  0.457547  -1.032757  0.336073
+C(income_groupnew)[T.2]  -0.565211  0.889822  -0.635195  0.545496
+C(cotinine_group)[T.0]   -0.448027  0.360568  -1.242559  0.254038
+amed_noalc                -0.01558  0.089152  -0.174762  0.866214
+energy                   -0.000733  0.000437  -1.679301  0.136986
+momage                    0.069144  0.039342   1.757531  0.122242
+pa_tot_v0                 0.087297  0.128937   0.677052  0.520113
+parity                   -0.353625  0.154959  -2.282056  0.056465
+
+                 Effect   Estimate    StdErr     tValue     Probt
+-----------------------  ---------  --------  ---------  --------
+Intercept                 1.620566  2.271057   0.713573  0.498585
+C(momrace)[T.0]            -0.8597  0.555483  -1.547662  0.165629
+C(momrace)[T.1]           -0.23031  0.571045  -0.403313  0.698753
+C(momrace)[T.2]           0.015657  0.603345    0.02595  0.980022
+C(mombmi_group)[T.0]       0.10788  0.531573   0.202945  0.844951
+C(mombmi_group)[T.1]      0.180999  0.698628   0.259077  0.803029
+C(momedu)[T.0]           -0.553525  0.818029  -0.676658  0.520348
+C(momedu)[T.1]           -0.515702  0.548972  -0.939397  0.378802
+C(income_groupnew)[T.0]    0.19456  0.779445   0.249614  0.810053
+C(income_groupnew)[T.1]  -0.118501   0.70625   -0.16779  0.871493
+C(income_groupnew)[T.2]  -0.712566  1.263799  -0.563829  0.590468
+C(cotinine_group)[T.0]     0.00522  0.543061   0.009612  0.992599
+amed_noalc               -0.046754  0.164876   -0.28357  0.784943
+energy                    0.000003  0.000672    0.00457  0.996481
+momage                   -0.006397  0.064183  -0.099673  0.923398
+pa_tot_v0                 0.091435  0.199571   0.458158  0.660723
+parity                   -0.336443  0.241251  -1.394573  0.205803
+

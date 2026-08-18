@@ -1,0 +1,13 @@
+                                                   The FREQ Procedure
+
+                                       Cumulative    Cumulative
+log_HCB_g    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------
+0                   20     83.33           20        83.33
+1                    4     16.67           24       100.00
+
+                                          Cumulative    Cumulative
+log_PCB153_g    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------------
+0                      20     83.33           20        83.33
+1                       4     16.67           24       100.00

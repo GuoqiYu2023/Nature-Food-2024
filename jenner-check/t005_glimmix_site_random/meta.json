@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_glimmix_site_random",
+  "source_file": "Table S8.sas",
+  "source_blob_sha": "2ce671387f044ab032978e2c7c5181a9256045e6",
+  "source_commit": "6c124153f8bac04ab7fe9dc0e376dc68b71f02f4",
+  "notes": "Keeps the %RunReg macro and the exact PROC GLIMMIX call -- CLASS block, ddfm=kr, and RANDOM INTERCEPT / SUBJECT=SITE_ID_fm002 TYPE=UN -- applied to 2 representative chemical outcomes instead of ~90. This is the one mixed-model (site random-effects) technique in the repo; every other shipped bundle uses fixed-effects PROC REG or PROC UNIVARIATE. Proprietary Windows LIBNAME replaced with a 24-row synthetic DATA step shaped like chemical_diet_final_analysis (no cohort data used)."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_reg_parameter_estimates",
+  "source_file": "Source results for Figure 1a and Table S4.sas",
+  "source_blob_sha": "1994e0a8b8a7638986c3fbf196e1ed7762ab66aa",
+  "source_commit": "6c124153f8bac04ab7fe9dc0e376dc68b71f02f4",
+  "notes": "Keeps the %RunReg macro, the exact PROC REG model statement (including TOL VIF COLLIN DW INFLUENCE diagnostics) and ODS OUTPUT ParameterEstimates capture verbatim -- this is the paper's main-results regression (manuscript Table 3) and the same macro is reused for Table S5/S6 and the race-stratified file with only the model RHS changed. Reduced from ~90 chemical outcomes to 2 representative ones. Proprietary Windows LIBNAME replaced with a 24-row synthetic DATA step shaped like chemical_diet_final_analysis (no cohort data used)."
+}
